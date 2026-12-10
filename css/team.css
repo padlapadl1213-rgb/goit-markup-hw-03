@@ -1,0 +1,6 @@
+.team { background-color: #f4f4fd; }
+.team-card { background-color: #fff; text-align: center; }
+.team h2 { margin-bottom: 72px; }
+.team ul { display: flex; gap: 24px; }
+.team-card { flex: 1; padding-bottom: 32px; border-radius: 0 0 4px 4px; overflow: hidden; }
+.team-card h3 { margin: 32px 0 8px; }

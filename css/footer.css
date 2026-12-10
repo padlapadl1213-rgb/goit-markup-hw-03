@@ -3,4 +3,4 @@
 .footer .logo { line-height: 1.33; }
 .footer { padding-block: 100px; }
 .footer .logo { display: inline-block; margin-bottom: 16px; }
-.footer p { max-width: 264px; }
+.footer-copy { max-width: 264px; }

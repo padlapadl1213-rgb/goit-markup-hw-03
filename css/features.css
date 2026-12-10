@@ -1,4 +1,4 @@
 .features { background-color: #fff; }
-.features ul { display: flex; gap: 24px; }
-.features li { flex: 1; }
-.features h3 { margin-bottom: 8px; }
+.features-list { display: flex; gap: 24px; }
+.features-item { flex: 1; }
+.features-title { margin-bottom: 8px; }
